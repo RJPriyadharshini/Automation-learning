@@ -1,0 +1,120 @@
+playwright
+\----------
+
+>> automation toll
+
+>>>it will support multiple languages, browsers, platforms
+
+>>>it is open source free and its under Microsoft for automating web browser testing
+
+>> it wil support mobile browser
+
+>> it is a frame work for automating web browsers , enabling end to end testing, dedicated api testing and interacting with web api
+
+>> release 2020
+
+
+>>t is an open source built on node.js library(java script run time environment)---and selenium is library --JRE-java runtime environment
+
+>> Node.js is open source ,cross platform java script runtime environment that executes java script ode outside of a web browser
+
+
+features
+\------------------\
+>>multiple languages, browsers, platforms
+
+>>cross browser----works with chromium(chrome or edge), firefox , webkit(safari)
+
+>>cross platform--- runs on windows, Mac, Linux
+
+>>cross-language-- javascript, type script, java, python, c#
+
+
+>testing mobile browsers
+
+>**APT testing** --built in api testing
+
+>> **Automatic waiting** (Autowait) --- playwright wait for elements to be ready before performing actions , reducing test flakiness
+
+>> **parallel execution** -- that supports running simultaneously in multiple browser instances for faster execution
+
+>> **Built in reporter**s--provides various report formats like html, json, and support third part reporting tools like allure
+
+
+>>**inspector**--- helps debug tests by showing click points and verifying locators in real time.
+
+>> **code generation(code gen)-**-- the codegen tool records your actions and converts them into test scripts in any supported languages
+
+>> **tracing(trace viewer)--> capture screen shorts, record videos, retries flaky tests, and logs steps automatically, capture all the information to investigate the test failure.**
+
+
+Type script
+\\-------\\
+datatype - which means what type of data stored in this 
+java script-dynamically type language
+let age=20
+in name=”john”
+age=”thirty”—it will change
+if we change the data type and store the value is possible
+typescript-statically typed language
+let age=30
+let name=”john”
+age=”thirty”—not accept
+if we change the data type and store the value is not possible
+why typescript
+javascript—ES3, ES4, ES5, ES6
+ECMAScript—ECMAScript is the standard to which all java script code must comply
+Typescript is a superset of java script—some features are added to the type script—with out breaking the java script features to add some additional features that’s why they develop type script
+
+TYPESCRIPT
+-------------
+It is open source object oriented language 
+It is superset of java script that compiles to plain JavaScript
+It is E6 version of JavaScript with some additional features
+Why 
+>>JavaScript Is dynamic programming language with no type system
+>>We need a language with type system which increase the code quality, readability and makes it is an easy to maintain and refractor code base.
+>> Errors can be identified at compile time rather than at run time
+>> so, without type system it is difficult to scale javascript to build complex applications 
+>> hence the reason to use typescript is that it support type system and allows javascript to be used at scale to build complex applications 
+Setup
+/------/
+1.Node.js-runtime environment 
+2.typescript compiler- compiles the typescript code into javascript
+3.vs code- like ide
+download node.js-lts
+How to use
+---------
+>> typescript code is written in a file with .ts extension and then compiled into javascript using the Type script Compiler.
+>>a type script compiler needs to be installed on you platform. Once installed the command 
+ Tsc<filename>.ts     compiles the typescript code into plain javascript file
+>>java script files can then be included in the html and run on any browser.
+                             tsc sample.ts
+Sample.ts---------------------------sample.js
+
+FEATURES
+-------------
+Cross platform
+Object oriented
+static type-checking
+Optional static typing
+DOM manipulation
+Es 6 Features
+------------------------
+typescript ----------------type script compiler-------------java script and run
+---- running the code
+create ts file 
+Tsc foldername\filename.ts
+
+run this code it will avoid the error set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+Node foldername\filename.ts               (or using below simple)
+-----install typescript executer
+   in terminal-npm install -g tsx
+------------------------------
+
+Javascript-basics
+------
+
+
+
+
